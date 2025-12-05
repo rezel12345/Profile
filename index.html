@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rezel | Personal Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+  <!-- ===== HEADER / NAVBAR ===== -->
+  <header class="glass-navbar">
+    <nav class="nav-inner">
+      <a href="#home" class="logo">Rezel</a>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="mobile-menu-btn" class="mobile-menu-btn">
+        <i data-lucide="menu"></i>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+<section id="home" class="hero">
+  <div class="hero-content">
+    <img src="profile.jpg" alt="Rezel" class="profile-img" />
+    <h1>Hello, I'm <span class="highlight">Rezel</span></h1>
+    <p>BSIT Student | Aspiring Web Developer & Designer</p>
+
+    <div class="hero-buttons">
+      <a href="#projects" class="btn">View Projects</a>
+      <a href="#contact" class="btn-outline">Contact Me</a>
+    </div>
+
+    <!-- 🌐 SOCIAL ICONS -->
+    <div class="social-links">
+      <a href="https://www.facebook.com/rezel.honculada.tabaranza" target="_blank" aria-label="Facebook">
+        <i data-lucide="facebook"></i>
+      </a>
+      <a href="https://www.instagram.com/hoculadatabaranza?igsh=MTd4YnJ3dzh3eDNrYg== target="_blank aria-label="Instagram">
+        <i data-lucide="instagram"></i>
+      </a>
+      <a href="https://github.com/rezel12345" target="_blank" aria-label="GitHub">
+        <i data-lucide="github"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <!-- ===== ABOUT SECTION ===== -->
+<section id="about" class="content-section">
+  <h2>About Me</h2>
+
+  <div class="about-box">
+    <div class="about-text">
+      <p>
+        I'm <span class="highlight">Rezel Tabaranza</span>, a 3rd-year BS Information Technology student 
+        at Bohol Island State University. I love crafting clean and responsive 
+        websites that merge aesthetic design with functionality. My goal is to 
+        become a professional front-end developer who creates visually appealing 
+        and accessible web experiences.
+      </p>
+    </div>
+
+    <div class="about-image">
+      <img src="profile.jpg" alt="Tech Design" />
+    </div>
+  </div>
+</section>
+
+
+  <!-- ===== SKILLS SECTION ===== -->
+<section id="skills" class="content-section">
+  <h2>Skills</h2>
+
+  <div class="skills-grid">
+    <div class="skill-card" 
+         data-image="html.png" 
+         data-description="I am skilled in HTML and love creating well-structured web pages.">HTML</div>
+
+    <div class="skill-card" 
+         data-image="css.png" 
+         data-description="CSS allows me to express my creativity through colors,and design.">CSS</div>
+
+    <div class="skill-card" 
+         data-image="designer.png" 
+         data-description="I  enjoy  designing clean, modern, and user-friendly interfaces.">Designer</div>
+
+    <div class="skill-card" 
+         data-image="drawing.png" 
+         data-description="Drawing is my favorite skill it’s where I express my emotions.">Drawing</div>
+  </div>
+
+  <!-- Image display -->
+  <div class="skill-image-box hidden">
+    <img id="skill-image" src="" alt="Skill Image" />
+  </div>
+
+  <!-- Text display -->
+  <div id="skill-description" class="skill-description hidden"></div>
+</section>
+
+
+
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section id="projects" class="content-section">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <article class="project-card">
+        <img src="logo.jpg" alt="Logo Design" class="project-img" />
+        <h3>Logo Design</h3>
+        <p>
+          A custom logo design showcasing minimal and modern styles, 
+          perfect for personal or business branding.
+        </p>
+      </article>
+
+      <article class="project-card">
+        <img src="photomanipulation.jpg" alt="Photo Manipulation Design" class="project-img" />
+        <h3>Photo Manipulation Design</h3>
+        <p>
+          A creative photo manipulation artwork combining digital effects 
+          and composition techniques to enhance visual storytelling.
+        </p>
+      </article>
+
+      <article class="project-card">
+        <img src="2.jpg" alt="Card Project" class="project-img" />
+        <h3>Student Record System</h3>
+        <p>
+          A C-program that performs CRUD operations to manage 
+          student data stored in text files.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== BUSINESS CARD SECTION ===== -->
+  <section id="business-card" class="content-section">
+    <h2>Business Card</h2>
+    <div class="business-card">
+      <img src="2.jpg" alt="Rezel" class="card-photo" />
+      <div class="card-info">
+        <h3>Rezel Tabaranza</h3>
+        <p>BSIT Student | Designer</p>
+        <div class="card-contact">
+          <p>📧 rezeltabaranza@gmail.com</p>
+          <p>📞 09555034984</p>
+          <p>🌐 www.rezelportfolio.com</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="content-section">
+    <h2>Contact Me</h2>
+    <form id="contact-form">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" rows="4" placeholder="Your Message..." required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>© 2025 Rezel | BISU Balilihan Campus | Web Systems & Technologies</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
